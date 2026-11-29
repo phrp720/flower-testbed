@@ -104,11 +104,6 @@ export default function ExperimentsPage() {
       <PageHeader
         title="Experiments"
         description="Every federated learning run, newest first."
-        actions={
-          <LinkButton href="/testbed/experiments/new" variant="primary" icon="add">
-            New experiment
-          </LinkButton>
-        }
       />
 
       <div className="flex flex-col lg:flex-row lg:items-center gap-3 mb-5">

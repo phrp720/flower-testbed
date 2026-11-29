@@ -297,11 +297,6 @@ export default function DashboardPage() {
       <PageHeader
         title="Dashboard"
         description="Everything running, and everything that has run."
-        actions={
-          <LinkButton href="/testbed/experiments/new" variant="primary" icon="add">
-            New experiment
-          </LinkButton>
-        }
       />
 
       {/* One card holding four numbers, divided by hairlines: they are one
